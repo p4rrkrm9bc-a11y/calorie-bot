@@ -23,6 +23,7 @@ from openai import OpenAI
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
 
+
 if not TELEGRAM_TOKEN or not OPENAI_API_KEY:
     print("ОШИБКА: Не заданы переменные окружения TELEGRAM_TOKEN и OPENAI_API_KEY")
     exit(1)
